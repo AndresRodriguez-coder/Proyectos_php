@@ -1,6 +1,6 @@
 <?php
-require_once 'index.php';
-require_once 'auth.php';
+require_once '../config/database.php';
+require_once '../includes/auth.php';
 
 if ($_POST) {
     $email = $_POST['email'];
